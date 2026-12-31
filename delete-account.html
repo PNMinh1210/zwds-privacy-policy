@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yêu cầu Xóa Tài khoản &amp; Dữ liệu (Account Deletion) - Zi Wei Pattern Explorer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #020617;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.15);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 { color: #f8fafc; font-size: 1.65rem; margin-top: 0; border-bottom: 1px solid #1e293b; padding-bottom: 14px; }
+    h2 { color: #34d399; font-size: 1.15rem; margin-top: 26px; }
+    p, li { color: #cbd5e1; font-size: 0.95rem; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9rem; }
+    th, td { border: 1px solid #334155; padding: 10px 12px; text-align: left; }
+    th { background: #1e293b; color: #f8fafc; }
+    .card {
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: #e2e8f0; }
+    input {
+      width: 100%; box-sizing: border-box; padding: 10px 12px; margin-bottom: 14px;
+      border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #f8fafc;
+    }
+    button {
+      background: #ef4444; color: #fff; border: none; border-radius: 8px;
+      padding: 11px 18px; font-weight: 700; cursor: pointer; font-size: 0.9rem;
+    }
+    button:hover { background: #dc2626; }
+    #msg { margin-top: 12px; font-size: 0.9rem; font-weight: 600; }
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Zi Wei Pattern Explorer • Package: com.minh.zwds</span>
+    <h1>Yêu cầu Xóa Tài khoản &amp; Dữ liệu Liên quan<br/><small style="font-size:0.95rem;color:#94a3b8;">Account &amp; Associated Data Deletion — Zi Wei Pattern Explorer</small></h1>
+
+    <p>
+      Trang này dành cho người dùng ứng dụng <strong>Zi Wei Pattern Explorer</strong> (mã gói Google Play: <code>com.minh.zwds</code>)
+      muốn xóa vĩnh viễn tài khoản đăng nhập (dùng cho module <em>Analytics 525,960</em>) và toàn bộ dữ liệu cá nhân liên quan.
+    </p>
+
+    <h2>1. Các bước xóa tài khoản (Steps to Delete Your Account)</h2>
+    <ul>
+      <li><strong>Cách 1 — Xóa trực tiếp ngay trong ứng dụng (Tức thì / 0 giây):</strong>
+        <ol>
+          <li>Mở ứng dụng <strong>Zi Wei Pattern Explorer</strong> trên điện thoại hoặc trình duyệt web.</li>
+          <li>Nhấn vào biểu tượng <strong>Analytics 525,960</strong> trên thanh công cụ và đăng nhập tài khoản của bạn.</li>
+          <li>Nhấn nút <strong>Xóa tài khoản ( biểu tượng thùng rác / Delete Account )</strong> trên góc phải thanh tài khoản và xác nhận. Tài khoản sẽ bị xóa vĩnh viễn ngay lập tức.</li>
+        </ol>
+      </li>
+      <li><strong>Cách 2 — Xóa trực tuyến ngay trên trang web này (Không cần mở lại app):</strong> Điền email và mật khẩu tài khoản vào biểu mẫu bên dưới và bấm <em>Xóa vĩnh viễn tài khoản của tôi</em>.</li>
+      <li><strong>Cách 3 — Gửi yêu cầu hỗ trợ qua Email (Nếu quên mật khẩu):</strong> Gửi email từ chính hộp thư đã đăng ký tới địa chỉ hỗ trợ của nhà phát triển hiển thị trên trang cửa hàng Google Play của <strong>Zi Wei Pattern Explorer</strong> với tiêu đề <code>[Delete Account] Zi Wei Pattern Explorer</code>. Yêu cầu sẽ được thực hiện hoàn tất trong tối đa <strong>7 ngày làm việc</strong>.</li>
+    </ul>
+
+    <div class="card">
+      <h3 style="margin-top:0;color:#f87171;font-size:1.05rem;">Biểu mẫu Tự xóa Tài khoản Trực tuyến (Instant Web Account Deletion)</h3>
+      <form id="delForm">
+        <label for="email">Email tài khoản cần xóa (Account Email)</label>
+        <input id="email" type="email" required placeholder="you@example.com" />
+        <label for="password">Mật khẩu xác nhận (Password)</label>
+        <input id="password" type="password" required placeholder="••••••••" />
+        <button type="submit">Xóa vĩnh viễn tài khoản của tôi (Delete Account Permanently)</button>
+        <div id="msg"></div>
+      </form>
+    </div>
+
+    <h2>2. Danh mục dữ liệu bị xóa, giữ lại &amp; Thời gian lưu trữ (Data Deleted, Kept &amp; Retention Period)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Loại dữ liệu (Data Type)</th>
+          <th>Xử lý khi xóa tài khoản (Action)</th>
+          <th>Thời gian lưu giữ thêm (Retention Period)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Thông tin tài khoản (Địa chỉ Email, Tên hiển thị, Mã băm mật khẩu)</td>
+          <td><strong>Xóa vĩnh viễn</strong> (Permanently Deleted)</td>
+          <td><strong>0 ngày</strong> (Xóa ngay lập tức; tối đa 7 ngày nếu gửi yêu cầu qua email)</td>
+        </tr>
+        <tr>
+          <td>Quyền gói dịch vụ &amp; Hồ sơ lá số gắn với tài khoản (<code>plan</code>, <code>birth_info</code>, <code>horoscope</code>)</td>
+          <td><strong>Xóa vĩnh viễn</strong> (Permanently Deleted)</td>
+          <td><strong>0 ngày</strong> (Xóa ngay lập tức)</td>
+        </tr>
+        <tr>
+          <td>Bộ nhớ đệm luận giải chung đã khử định danh (Anonymized non-personal chart pattern cache)</td>
+          <td><strong>Giữ lại ở dạng ẩn danh</strong> (Không chứa tên, email hay bất kỳ thông tin nhận dạng người dùng nào)</td>
+          <td>Không gắn với danh tính cá nhân</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top:24px;font-size:0.85rem;color:#94a3b8;">
+      Xem thêm: <a href="./privacy-policy.html">Chính sách Quyền riêng tư đầy đủ (Full Privacy Policy)</a>
+    </p>
+  </div>
+
+  <script>
+    document.getElementById('delForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var msgEl = document.getElementById('msg');
+      msgEl.style.color = '#94a3b8';
+      msgEl.textContent = 'Đang gửi yêu cầu xóa tài khoản...';
+      var apiBase = window.location.hostname.includes('github.io')
+        ? 'https://zi-wei.onrender.com'
+        : '';
+      try {
+        var res = await fetch(apiBase + '/api/auth/delete-account-web', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: document.getElementById('email').value.trim(),
+            password: document.getElementById('password').value
+          })
+        });
+        var data = await res.json();
+        if (res.ok) {
+          msgEl.style.color = '#34d399';
+          msgEl.textContent = data.message || 'Đã xóa vĩnh viễn tài khoản thành công.';
+          document.getElementById('delForm').reset();
+        } else {
+          msgEl.style.color = '#f87171';
+          msgEl.textContent = data.detail || 'Email hoặc mật khẩu không đúng.';
+        }
+      } catch (err) {
+        msgEl.style.color = '#f87171';
+        msgEl.textContent = 'Không thể kết nối máy chủ. Vui lòng xóa trực tiếp trong ứng dụng hoặc gửi email yêu cầu hỗ trợ.';
+      }
+    });
+  </script>
+</body>
+</html>
