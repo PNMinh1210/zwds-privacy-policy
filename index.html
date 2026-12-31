@@ -3,11 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chính sách Quyền riêng tư (Privacy Policy) - Zi Wei Pattern Explorer</title>
+  <title>Chính sách Quyền riêng tư &amp; Xóa tài khoản - Zi Wei Pattern Explorer</title>
   <style>
-    :root {
-      color-scheme: dark light;
-    }
+    :root { color-scheme: dark light; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -25,22 +23,12 @@
       padding: 32px 28px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
-    h1 {
-      color: #f8fafc;
-      font-size: 1.75rem;
-      margin-top: 0;
-      border-bottom: 1px solid #1e293b;
-      padding-bottom: 14px;
-    }
-    h2 {
-      color: #34d399;
-      font-size: 1.2rem;
-      margin-top: 28px;
-    }
-    p, li {
-      color: #cbd5e1;
-      font-size: 0.96rem;
-    }
+    h1 { color: #f8fafc; font-size: 1.75rem; margin-top: 0; border-bottom: 1px solid #1e293b; padding-bottom: 14px; }
+    h2 { color: #34d399; font-size: 1.2rem; margin-top: 28px; }
+    p, li { color: #cbd5e1; font-size: 0.96rem; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9rem; }
+    th, td { border: 1px solid #334155; padding: 10px 12px; text-align: left; }
+    th { background: #1e293b; color: #f8fafc; }
     .badge {
       display: inline-block;
       background: rgba(16, 185, 129, 0.15);
@@ -55,76 +43,98 @@
     .box {
       background: #020617;
       border-left: 4px solid #f59e0b;
-      padding: 14px 18px;
+      padding: 16px 20px;
       border-radius: 8px;
       margin: 18px 0;
     }
-    hr {
-      border: 0;
-      border-top: 1px solid #1e293b;
-      margin: 36px 0;
-    }
-    a {
-      color: #38bdf8;
-    }
+    hr { border: 0; border-top: 1px solid #1e293b; margin: 36px 0; }
+    a { color: #38bdf8; }
   </style>
 </head>
 <body>
   <div class="container">
-    <span class="badge">Package ID: com.minh.zwds</span>
+    <span class="badge">App: Zi Wei Pattern Explorer • Package ID: com.minh.zwds</span>
     <h1>Chính sách Quyền riêng tư (Privacy Policy)<br/>Zi Wei Pattern Explorer</h1>
-    <p><strong>Ngày cập nhật hiệu lực / Effective Date:</strong> 29/12/2026</p>
+    <p><strong>Ngày cập nhật hiệu lực / Effective Date:</strong> 31/12/2026</p>
 
     <p>
       Chính sách Quyền riêng tư này mô tả cách ứng dụng di động và ứng dụng web
-      <strong>Zi Wei Pattern Explorer</strong> (mã gói: <code>com.minh.zwds</code>) xử lý, bảo vệ và lưu trữ thông tin khi bạn sử dụng ứng dụng.
+      <strong>Zi Wei Pattern Explorer</strong> (mã gói trên Google Play: <code>com.minh.zwds</code>) xử lý, bảo vệ và lưu trữ thông tin người dùng.
     </p>
 
     <h2>1. Dữ liệu chúng tôi xử lý (Information We Process)</h2>
     <ul>
-      <li><strong>Thông tin lập lá số do người dùng nhập (Tùy chọn):</strong> Họ tên hoặc bí danh, giới tính, ngày tháng năm sinh và giờ sinh để tính toán lá số Tử Vi Đẩu Số ngay trên thiết bị của bạn. Bạn có thể sử dụng bí danh bất kỳ mà không cần cung cấp tên thật.</li>
-      <li><strong>Nội dung hỏi đáp Trợ lý AI (Tùy chọn):</strong> Khi bạn chủ động bấm sử dụng tính năng <em>Luận giải chung</em> hoặc <em>Hỏi đáp vận hạn</em>, ứng dụng sẽ gửi câu hỏi và ngữ cảnh lá số qua kết nối mã hóa HTTPS tới máy chủ xử lý AI để tạo nội dung phản hồi.</li>
-      <li><strong>Học liệu Offline:</strong> Toàn bộ 194 bài học Tử Vi Đẩu Số hoạt động hoàn toàn ngoại tuyến trên thiết bị mà không thu thập bất kỳ dữ liệu cá nhân nào.</li>
-      <li><strong>Dữ liệu KHÔNG thu thập:</strong> Ứng dụng <strong>không</strong> yêu cầu đăng nhập bắt buộc, <strong>không</strong> thu thập danh bạ, vị trí GPS, camera, micro, tin nhắn SMS hay mã định danh quảng cáo.</li>
+      <li><strong>Tài khoản người dùng (Email &amp; Mật khẩu — Tùy chọn cho Module Analytics 525,960):</strong> Người dùng có thể sử dụng miễn phí các tính năng Lập lá số, đọc 194 Bài học Tử Vi và Luận giải cơ bản mà không cần tạo tài khoản. Khi muốn truy cập module chuyên sâu <em>Analytics 525,960 Lá số Hữu hạn</em>, người dùng có thể tạo tài khoản bằng <strong>Địa chỉ Email và Mật khẩu</strong> (mật khẩu được băm mật mã một chiều <code>PBKDF2-SHA256</code> / Supabase Auth, không bao giờ lưu dạng văn bản thuần).</li>
+      <li><strong>Thông tin lập lá số do người dùng nhập (Tùy chọn):</strong> Họ tên hoặc bí danh, giới tính, ngày tháng năm sinh và giờ sinh để tính toán lá số Tử Vi Đẩu Số.</li>
+      <li><strong>Nội dung hỏi đáp Trợ lý AI (Tùy chọn):</strong> Câu hỏi người dùng chủ động gửi lên hệ thống Hỏi đáp vận hạn qua kết nối mã hóa HTTPS.</li>
+      <li><strong>Dữ liệu KHÔNG thu thập:</strong> Không thu thập danh bạ, vị trí GPS, camera, micro, tin nhắn SMS hay mã định danh quảng cáo.</li>
     </ul>
 
-    <h2>2. Mục đích sử dụng dữ liệu (How We Use Information)</h2>
+    <h2>2. Mục đích sử dụng &amp; Bảo mật dữ liệu (Purpose &amp; Security)</h2>
     <ul>
-      <li>Tính toán an sao, lập bản đồ lá số Tử Vi Đẩu Số theo Âm lịch / Dương lịch.</li>
-      <li>Cung cấp phản hồi tư vấn, luận giải tự động theo yêu cầu trực tiếp của người dùng (App Functionality).</li>
-      <li>Lưu bộ nhớ đệm (cache) lịch sử trò chuyện cục bộ trên máy người dùng (SQLite) và bộ nhớ đệm truy vấn để tối ưu tốc độ phản hồi và chống spam (Cloudflare Turnstile).</li>
+      <li><strong>Chức năng ứng dụng &amp; Quản lý tài khoản (App Functionality &amp; Account Management):</strong> Xác thực đăng nhập, kiểm tra phân quyền gói tài khoản (<code>free</code> / <code>pro</code> / <code>admin</code>) cho module Analytics 525,960, lập lá số và phản hồi câu hỏi tư vấn.</li>
+      <li><strong>Mã hóa đường truyền:</strong> Toàn bộ dữ liệu truyền tải qua mạng đều được mã hóa bằng <strong>HTTPS/TLS</strong> và kiểm tra toàn vẹn bằng chữ ký <strong>HMAC-SHA256</strong>.</li>
+      <li><strong>Không quảng cáo &amp; Không bán dữ liệu:</strong> Ứng dụng không chứa quảng cáo và không bán hay chia sẻ dữ liệu cá nhân cho bất kỳ bên thứ ba tiếp thị nào.</li>
     </ul>
 
-    <h2>3. Chia sẻ &amp; Bảo mật dữ liệu (Data Sharing &amp; Security)</h2>
-    <ul>
-      <li><strong>Mã hóa đường truyền:</strong> Mọi kết nối mạng giữa ứng dụng và máy chủ đều được mã hóa qua giao thức <strong>HTTPS/TLS</strong> và chữ ký toàn vẹn <strong>HMAC-SHA256</strong>.</li>
-      <li><strong>Không bán hoặc chia sẻ cho quảng cáo:</strong> Chúng tôi <strong>không</strong> bán, trao đổi hay chia sẻ dữ liệu người dùng cho bất kỳ bên thứ ba tiếp thị hay mạng quảng cáo nào.</li>
-      <li>Ứng dụng không hiển thị quảng cáo của bên thứ ba.</li>
-    </ul>
-
-    <h2>4. Quyền kiểm soát &amp; Yêu cầu xóa dữ liệu (Data Retention &amp; Deletion Requests)</h2>
+    <h2 id="delete-account">3. Hướng dẫn Xóa Tài khoản &amp; Dữ liệu liên quan (Account &amp; Data Deletion Policy)</h2>
     <div class="box">
-      <ul>
-        <li><strong>Xóa trực tiếp trên ứng dụng:</strong> Bạn có thể xóa ngay lập tức từng cuộc hội thoại hỏi đáp bằng nút <em>Xóa đoạn chat</em> ngay trong giao diện Hỏi đáp vận hạn, hoặc gỡ cài đặt / xóa dữ liệu ứng dụng trên thiết bị để xóa toàn bộ bộ nhớ cục bộ.</li>
-        <li><strong>Yêu cầu xóa dữ liệu máy chủ:</strong> Để yêu cầu xóa bất kỳ bản ghi hội thoại đã lưu đệm nào trên máy chủ, vui lòng gửi yêu cầu tới địa chỉ liên hệ hỗ trợ của nhà phát triển (nêu trên trang cửa hàng Google Play của <strong>Zi Wei Pattern Explorer</strong>) kèm thông tin phiên chat hoặc tên lá số. Yêu cầu sẽ được xử lý hoàn tất trong vòng 7 ngày làm việc.</li>
-      </ul>
+      <p style="margin-top:0;">
+        Người dùng ứng dụng <strong>Zi Wei Pattern Explorer</strong> có thể xóa vĩnh viễn tài khoản và dữ liệu cá nhân liên quan bất kỳ lúc nào theo các cách sau:
+      </p>
+      <ol>
+        <li><strong>Xóa trực tiếp ngay trong ứng dụng Zi Wei Pattern Explorer (Tức thì):</strong> Mở ứng dụng → Vào mục <strong>Analytics 525,960</strong> → Đăng nhập tài khoản → Nhấn nút <strong>Xóa tài khoản (Delete Account / Biểu tượng thùng rác)</strong> trên góc phải thanh tài khoản → Xác nhận xóa.</li>
+        <li><strong>Xóa trực tuyến trên Web (Không cần cài lại ứng dụng):</strong> Truy cập trang tự xóa tài khoản tại <a href="./delete-account.html">/delete-account.html</a> (hoặc gửi yêu cầu từ email đã đăng ký tới email hỗ trợ nhà phát triển hiển thị trên trang cửa hàng Google Play của <strong>Zi Wei Pattern Explorer</strong> với tiêu đề <code>[Delete Account] Zi Wei Pattern Explorer</code>).</li>
+      </ol>
     </div>
 
-    <h2>5. Đối tượng người dùng &amp; Trẻ em (Children's Privacy)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Loại dữ liệu (Data Type)</th>
+          <th>Trạng thái khi xóa tài khoản (Action)</th>
+          <th>Thời gian lưu giữ bổ sung (Retention Period)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Email đăng nhập, Tên hiển thị, Mã băm mật khẩu, Trạng thái phân quyền (<code>plan</code>)</td>
+          <td><strong>Xóa vĩnh viễn</strong> (Deleted)</td>
+          <td><strong>0 ngày</strong> (Xóa ngay lập tức khi bấm trong app/web; tối đa 7 ngày làm việc nếu gửi yêu cầu qua email)</td>
+        </tr>
+        <tr>
+          <td>Hồ sơ ngày sinh / lá số đã lưu gắn với User ID &amp; Lịch sử hội thoại trong máy</td>
+          <td><strong>Xóa vĩnh viễn</strong> (Deleted)</td>
+          <td><strong>0 ngày</strong></td>
+        </tr>
+        <tr>
+          <td>Bộ nhớ đệm văn bản luận giải chung đã khử hoàn toàn định danh (Anonymized reading cache)</td>
+          <td><strong>Giữ lại ở dạng vô danh</strong> (Không chứa email, tên hay liên kết tới người dùng)</td>
+          <td>Lưu vô danh để tối ưu hiệu năng tra cứu</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Đối tượng người dùng &amp; Trẻ em (Children's Privacy)</h2>
     <p>
-      Ứng dụng là tài liệu tham khảo văn hóa – học thuật Tử Vi Đẩu Số dành cho người dùng từ 16 tuổi trở lên và không hướng tới trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi.
+      Ứng dụng dành cho người dùng từ 16 tuổi trở lên và không hướng tới trẻ em dưới 13 tuổi.
     </p>
 
     <hr />
 
-    <h2>English Summary (For Google Play Review)</h2>
+    <h2>English Summary (Account Deletion &amp; Data Safety for Google Play Review)</h2>
     <p>
-      <strong>Zi Wei Pattern Explorer</strong> (<code>com.minh.zwds</code>) allows users to generate traditional Zi Wei Dou Shu astrological charts and read 194 educational lessons offline without creating an account.
+      <strong>App Name:</strong> Zi Wei Pattern Explorer (<code>com.minh.zwds</code>)
     </p>
     <ul>
-      <li><strong>Data Collected (Optional):</strong> User-entered alias/name, birth date/time, gender, and optional AI chat questions when the user explicitly requests AI interpretation or Q&amp;A.</li>
-      <li><strong>Security:</strong> All network requests are encrypted in transit via HTTPS/TLS. No third-party advertising SDKs are used, and no user data is sold or shared with third parties for marketing.</li>
-      <li><strong>Data Deletion:</strong> Users can delete conversation histories directly inside the app's Chat interface at any time, clear local app storage, or request server-side cache deletion via the developer support email listed on the Google Play Store page.</li>
+      <li><strong>Account Creation Method:</strong> Optional <strong>Email (Username) and Password</strong> authentication used strictly for Account Management and entitlement access to the <em>Analytics 525,960</em> module.</li>
+      <li><strong>How to Request / Perform Account Deletion:</strong>
+        <ol>
+          <li><strong>In-App Instant Deletion:</strong> Open <em>Zi Wei Pattern Explorer</em> → Open <em>Analytics 525,960</em> → Sign in → Tap <strong>Delete Account (Xóa tài khoản)</strong> and confirm.</li>
+          <li><strong>Web Deletion / Email Request:</strong> Use the self-service deletion form at <a href="./delete-account.html">delete-account.html</a> or email the developer support address listed on the Google Play Store listing of <strong>Zi Wei Pattern Explorer</strong> with subject <code>[Delete Account] Zi Wei Pattern Explorer</code>.</li>
+        </ol>
+      </li>
+      <li><strong>Data Deleted vs. Kept &amp; Retention Period:</strong> Account email, display name, password hash, subscription plan role, and user-linked birth/horoscope records are <strong>permanently deleted immediately (0-day additional retention; within 7 business days for manual email requests)</strong>. De-identified, non-personal astrological pattern caches without any user identifier may be retained anonymously.</li>
     </ul>
   </div>
 </body>
